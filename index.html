@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ed">
+  <meta name="description" content="Profil informasi Perusahaan Rokok Gadis Desa.">
+  <title>Profil Perusahaan | Gadis Desa</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20352d;
+      --muted: #64746c;
+      --paper: #f4f3ed;
+      --surface: #fffefa;
+      --green: #355847;
+      --line: #dce1d8;
+      --warning: #fff4dc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    header { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-size: .95rem; font-weight: 750; letter-spacing: .04em; text-decoration: none; }
+    .nav-links { display: flex; gap: 24px; font-size: .9rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--ink); }
+    main { padding: 58px 0 72px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(32px, 7vw, 78px);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--surface);
+    }
+    .hero::after {
+      position: absolute;
+      top: -110px;
+      right: -85px;
+      width: 310px;
+      height: 310px;
+      border: 1px solid #dfe5dc;
+      border-radius: 50%;
+      box-shadow: 0 0 0 34px var(--surface), 0 0 0 35px #e8ebe4, 0 0 0 70px var(--surface), 0 0 0 71px #eef0ea;
+      content: "";
+      pointer-events: none;
+    }
+    .eyebrow { color: var(--green); font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 700px; margin: 16px 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.6rem, 7vw, 5rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.04; }
+    .intro { max-width: 610px; margin: 0; color: var(--muted); font-size: 1.08rem; }
+    .section-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 22px; margin-top: 22px; }
+    .card { padding: clamp(24px, 4vw, 38px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface); }
+    h2 { margin: 0 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 1.8rem; font-weight: 500; letter-spacing: -.02em; }
+    .card p { margin: 0; color: var(--muted); }
+    .note { border-color: #ebdcba; background: var(--warning); }
+    .note h2 { font-family: inherit; font-size: 1rem; font-weight: 750; letter-spacing: 0; }
+    .note p { color: #594a2e; font-size: .95rem; }
+    .details { margin: 20px 0 0; padding: 0; list-style: none; }
+    .details li { padding: 12px 0; border-top: 1px solid var(--line); color: var(--muted); }
+    .details strong { display: block; color: var(--ink); font-size: .9rem; }
+    footer { padding: 24px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 28px, 1080px); }
+      .nav { align-items: flex-start; flex-direction: column; gap: 10px; }
+      .nav-links { flex-wrap: wrap; gap: 8px 18px; }
+      main { padding: 28px 0 44px; }
+      .hero::after { top: -190px; right: -190px; }
+      .section-grid { grid-template-columns: 1fr; }
+      .footer-row { flex-direction: column; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap nav" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda">GADIS DESA</a>
+      <div class="nav-links">
+        <a href="#profil">Profil</a>
+        <a href="#informasi">Informasi</a>
+        <a href="#kesehatan">Peringatan kesehatan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap" id="beranda">
+    <section class="hero" aria-labelledby="page-title">
+      <span class="eyebrow">Profil perusahaan</span>
+      <h1 id="page-title">Perusahaan Rokok Gadis Desa</h1>
+      <p class="intro">Halaman informasi perusahaan. Konten ini bersifat informatif, bukan katalog produk, layanan penjualan, atau ajakan untuk menggunakan produk tembakau.</p>
+    </section>
+
+    <div class="section-grid">
+      <section class="card" id="profil" aria-labelledby="profile-title">
+        <h2 id="profile-title">Tentang perusahaan</h2>
+        <p>Gadis Desa adalah nama perusahaan yang tercantum pada profil ini. Untuk menyampaikan informasi yang akurat, lengkapi halaman ini hanya dengan data resmi yang telah diverifikasi, seperti sejarah perusahaan, alamat kantor, dan informasi badan usaha.</p>
+        <ul class="details" id="informasi">
+          <li><strong>Nama</strong>Perusahaan Rokok Gadis Desa</li>
+          <li><strong>Informasi resmi</strong>Tambahkan detail perusahaan yang telah dikonfirmasi oleh pihak berwenang.</li>
+        </ul>
+      </section>
+
+      <aside class="card note" id="kesehatan" aria-labelledby="health-title">
+        <h2 id="health-title">Peringatan kesehatan</h2>
+        <p>Merokok berbahaya bagi kesehatan. Produk tembakau mengandung nikotin yang dapat menyebabkan ketergantungan. Jauhkan produk tembakau dari anak-anak dan remaja. Halaman ini tidak menganjurkan konsumsi tembakau.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© <span id="year">2026</span> Perusahaan Rokok Gadis Desa</span>
+      <span>Informasi perusahaan · Bukan promosi produk</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
