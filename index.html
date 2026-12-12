@@ -3,127 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f3ed">
-  <meta name="description" content="Profil informasi Perusahaan Rokok Gadis Desa.">
-  <title>Profil Perusahaan | Gadis Desa</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #20352d;
-      --muted: #64746c;
-      --paper: #f4f3ed;
-      --surface: #fffefa;
-      --green: #355847;
-      --line: #dce1d8;
-      --warning: #fff4dc;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.65;
-    }
-    a { color: inherit; }
-    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
-    header { padding: 22px 0; border-bottom: 1px solid var(--line); }
-    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { font-size: .95rem; font-weight: 750; letter-spacing: .04em; text-decoration: none; }
-    .nav-links { display: flex; gap: 24px; font-size: .9rem; }
-    .nav-links a { color: var(--muted); text-decoration: none; }
-    .nav-links a:hover { color: var(--ink); }
-    main { padding: 58px 0 72px; }
-    .hero {
-      position: relative;
-      overflow: hidden;
-      padding: clamp(32px, 7vw, 78px);
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      background: var(--surface);
-    }
-    .hero::after {
-      position: absolute;
-      top: -110px;
-      right: -85px;
-      width: 310px;
-      height: 310px;
-      border: 1px solid #dfe5dc;
-      border-radius: 50%;
-      box-shadow: 0 0 0 34px var(--surface), 0 0 0 35px #e8ebe4, 0 0 0 70px var(--surface), 0 0 0 71px #eef0ea;
-      content: "";
-      pointer-events: none;
-    }
-    .eyebrow { color: var(--green); font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
-    h1 { max-width: 700px; margin: 16px 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.6rem, 7vw, 5rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.04; }
-    .intro { max-width: 610px; margin: 0; color: var(--muted); font-size: 1.08rem; }
-    .section-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 22px; margin-top: 22px; }
-    .card { padding: clamp(24px, 4vw, 38px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface); }
-    h2 { margin: 0 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 1.8rem; font-weight: 500; letter-spacing: -.02em; }
-    .card p { margin: 0; color: var(--muted); }
-    .note { border-color: #ebdcba; background: var(--warning); }
-    .note h2 { font-family: inherit; font-size: 1rem; font-weight: 750; letter-spacing: 0; }
-    .note p { color: #594a2e; font-size: .95rem; }
-    .details { margin: 20px 0 0; padding: 0; list-style: none; }
-    .details li { padding: 12px 0; border-top: 1px solid var(--line); color: var(--muted); }
-    .details strong { display: block; color: var(--ink); font-size: .9rem; }
-    footer { padding: 24px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
-    .footer-row { display: flex; justify-content: space-between; gap: 20px; }
-    @media (max-width: 700px) {
-      .wrap { width: min(100% - 28px, 1080px); }
-      .nav { align-items: flex-start; flex-direction: column; gap: 10px; }
-      .nav-links { flex-wrap: wrap; gap: 8px 18px; }
-      main { padding: 28px 0 44px; }
-      .hero::after { top: -190px; right: -190px; }
-      .section-grid { grid-template-columns: 1fr; }
-      .footer-row { flex-direction: column; gap: 4px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+  <meta name="theme-color" content="#27211b">
+  <meta name="description" content="Profil informasi perusahaan PR. Supi Suwarjo di Banjarnegara, Jawa Tengah.">
+  <title>PR. Supi Suwarjo | Profil Perusahaan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#27211b',earth:'#49372a',leaf:'#52664d',sand:'#f5f0e7',amber:'#d3a75c',muted:'#746c62'},fontFamily:{display:['Georgia','serif']}}}};</script>
+  <style>html{scroll-behavior:smooth}body{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.hero-bg{background-image:radial-gradient(ellipse at 82% 18%,rgba(211,167,92,.17),transparent 35%),radial-gradient(ellipse at 15% 100%,rgba(82,102,77,.2),transparent 42%)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}</style>
 </head>
-<body>
-  <header>
-    <nav class="wrap nav" aria-label="Navigasi utama">
-      <a class="brand" href="#beranda">GADIS DESA</a>
-      <div class="nav-links">
-        <a href="#profil">Profil</a>
-        <a href="#informasi">Informasi</a>
-        <a href="#kesehatan">Peringatan kesehatan</a>
-      </div>
-    </nav>
-  </header>
-
-  <main class="wrap" id="beranda">
-    <section class="hero" aria-labelledby="page-title">
-      <span class="eyebrow">Profil perusahaan</span>
-      <h1 id="page-title">Perusahaan Rokok Gadis Desa</h1>
-      <p class="intro">Halaman informasi perusahaan. Konten ini bersifat informatif, bukan katalog produk, layanan penjualan, atau ajakan untuk menggunakan produk tembakau.</p>
-    </section>
-
-    <div class="section-grid">
-      <section class="card" id="profil" aria-labelledby="profile-title">
-        <h2 id="profile-title">Tentang perusahaan</h2>
-        <p>Gadis Desa adalah nama perusahaan yang tercantum pada profil ini. Untuk menyampaikan informasi yang akurat, lengkapi halaman ini hanya dengan data resmi yang telah diverifikasi, seperti sejarah perusahaan, alamat kantor, dan informasi badan usaha.</p>
-        <ul class="details" id="informasi">
-          <li><strong>Nama</strong>Perusahaan Rokok Gadis Desa</li>
-          <li><strong>Informasi resmi</strong>Tambahkan detail perusahaan yang telah dikonfirmasi oleh pihak berwenang.</li>
-        </ul>
-      </section>
-
-      <aside class="card note" id="kesehatan" aria-labelledby="health-title">
-        <h2 id="health-title">Peringatan kesehatan</h2>
-        <p>Merokok berbahaya bagi kesehatan. Produk tembakau mengandung nikotin yang dapat menyebabkan ketergantungan. Jauhkan produk tembakau dari anak-anak dan remaja. Halaman ini tidak menganjurkan konsumsi tembakau.</p>
-      </aside>
-    </div>
-  </main>
-
-  <footer>
-    <div class="wrap footer-row">
-      <span>© <span id="year">2026</span> Perusahaan Rokok Gadis Desa</span>
-      <span>Informasi perusahaan · Bukan promosi produk</span>
-    </div>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<body class="bg-sand text-ink antialiased">
+<a class="fixed -top-20 left-4 z-50 rounded bg-white px-4 py-3 font-semibold focus:top-4" href="#main">Lewati ke konten</a>
+<header class="sticky top-0 z-40 border-b border-white/10 bg-ink/95 text-white backdrop-blur"><nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8" aria-label="Navigasi utama"><a class="text-sm font-bold tracking-[.12em]" href="#home">PR. SUPI SUWARJO</a><button id="menu-toggle" class="rounded-lg border border-white/20 px-3 py-2 text-sm md:hidden" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button><div id="nav-links" class="absolute left-0 right-0 top-full hidden border-b border-white/10 bg-ink px-5 pb-4 md:static md:flex md:gap-7 md:border-0 md:bg-transparent md:p-0"><a class="block py-2 text-sm text-white/75 hover:text-white" href="#home">Home</a><a class="block py-2 text-sm text-white/75 hover:text-white" href="#tentang">Tentang Kami</a><a class="block py-2 text-sm text-white/75 hover:text-white" href="#arah">Visi &amp; Misi</a><a class="block py-2 text-sm text-white/75 hover:text-white" href="#legalitas">Legalitas</a><a class="block py-2 text-sm text-white/75 hover:text-white" href="#kontak">Kontak</a></div></nav></header>
+<main id="main">
+<section id="home" class="hero-bg bg-ink text-white"><div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[1.2fr_.8fr]"><div><p class="mb-6 text-xs font-bold uppercase tracking-[.2em] text-amber">Profil Perusahaan · Banjarnegara</p><h1 class="font-display text-5xl leading-tight sm:text-6xl lg:text-7xl">PR. Supi<br class="hidden sm:block"> Suwarjo</h1><p class="mt-7 max-w-2xl text-lg leading-8 text-white/75">Informasi umum perusahaan manufaktur di sektor Industri Hasil Tembakau (IHT), berlokasi di Kabupaten Banjarnegara, Jawa Tengah.</p><div class="mt-8 flex flex-wrap gap-3"><a class="rounded-full bg-amber px-6 py-3 text-sm font-bold text-ink hover:bg-amber/90" href="#tentang">Tentang perusahaan ↓</a><a class="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold hover:bg-white/10" href="#legalitas">Data legalitas</a></div></div><aside class="rounded-3xl border border-white/15 bg-white/[.06] p-8 sm:p-10"><p class="text-xs font-bold uppercase tracking-[.18em] text-amber">Identitas usaha</p><h2 class="mt-5 font-display text-3xl">Manufaktur / Industri Hasil Tembakau</h2><dl class="mt-7 space-y-4 border-t border-white/15 pt-6 text-sm"><div><dt class="text-white/50">Lokasi</dt><dd class="mt-1 font-medium">Banjarnegara, Jawa Tengah</dd></div><div><dt class="text-white/50">Golongan</dt><dd class="mt-1 font-medium">Golongan III, sesuai keterangan perusahaan</dd></div></dl></aside></div></section>
+<section class="border-y border-[#e4ded2] bg-[#eee8dc]" aria-label="Peringatan kesehatan"><div class="mx-auto flex max-w-7xl gap-4 px-5 py-5 sm:px-8"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-earth font-bold text-white" aria-hidden="true">!</span><p class="text-sm leading-6 text-earth"><strong>Peringatan kesehatan:</strong> Merokok berbahaya bagi kesehatan dan nikotin dapat menyebabkan ketergantungan. Produk tembakau tidak untuk anak-anak dan remaja. Situs ini berisi informasi perusahaan, bukan katalog atau ajakan konsumsi.</p></div></section>
+<section id="tentang" class="scroll-mt-24 px-5 py-20 sm:px-8 sm:py-24"><div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.8fr_1.2fr]"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-leaf">Tentang Kami</p><h2 class="mt-4 font-display text-4xl sm:text-5xl">Berakar di Banjarnegara</h2></div><div><p class="text-lg leading-8 text-muted">PR. Supi Suwarjo adalah perusahaan manufaktur di sektor Industri Hasil Tembakau (IHT) yang berlokasi di Kabupaten Banjarnegara, Jawa Tengah. Menurut informasi perusahaan, kegiatan usaha ini dibangun dengan perhatian pada keterlibatan tenaga kerja setempat dan operasional berizin.</p><p class="mt-5 leading-7 text-muted">Perusahaan menyatakan melibatkan pengrajin lokal dalam kegiatan produksi. Keterangan legalitas dan operasional di halaman ini mengikuti data yang diberikan dan belum diverifikasi secara independen.</p><div class="mt-8 grid gap-4 sm:grid-cols-3"><div class="rounded-2xl border border-[#e2dbce] bg-white/60 p-5"><p class="text-xl font-semibold text-earth">Banjarnegara</p><p class="mt-1 text-sm text-muted">Lokasi usaha</p></div><div class="rounded-2xl border border-[#e2dbce] bg-white/60 p-5"><p class="text-xl font-semibold text-earth">18+</p><p class="mt-1 text-sm text-muted">Pengrajin lokal*</p></div><div class="rounded-2xl border border-[#e2dbce] bg-white/60 p-5"><p class="text-xl font-semibold text-earth">IHT</p><p class="mt-1 text-sm text-muted">Sektor kegiatan</p></div></div><p class="mt-3 text-xs text-muted">*Jumlah berdasarkan keterangan perusahaan.</p></div></div></section>
+<section id="arah" class="scroll-mt-24 bg-[#eae4d8] px-5 py-20 sm:px-8"><div class="mx-auto max-w-7xl"><p class="text-xs font-bold uppercase tracking-[.2em] text-leaf">Arah Perusahaan</p><h2 class="mt-4 font-display text-4xl sm:text-5xl">Visi &amp; Misi</h2><p class="mt-4 max-w-2xl leading-7 text-muted">Ringkasan prinsip korporat berdasarkan keterangan yang diberikan.</p><div class="mt-9 grid gap-5 lg:grid-cols-[.8fr_1.2fr]"><article class="rounded-3xl bg-earth p-8 text-white sm:p-10"><p class="text-xs font-bold uppercase tracking-[.18em] text-amber">Visi</p><p class="mt-6 font-display text-2xl leading-relaxed">Menjalankan usaha industri hasil tembakau secara bertanggung jawab dengan keterlibatan tenaga kerja lokal.</p></article><article class="rounded-3xl border border-[#ddd5c7] bg-sand p-8 sm:p-10"><p class="text-xs font-bold uppercase tracking-[.18em] text-leaf">Misi</p><ol class="mt-6 space-y-5 text-muted"><li class="flex gap-4"><span class="font-display text-xl text-amber">01</span><p>Menjalankan kegiatan usaha dengan memperhatikan ketentuan dan administrasi yang berlaku.</p></li><li class="flex gap-4"><span class="font-display text-xl text-amber">02</span><p>Mendorong keterlibatan dan keberlanjutan peran tenaga kerja lokal.</p></li><li class="flex gap-4"><span class="font-display text-xl text-amber">03</span><p>Menjaga tata kelola dan pengendalian proses kerja di lingkungan perusahaan.</p></li></ol></article></div></div></section>
+<section id="legalitas" class="scroll-mt-24 px-5 py-20 sm:px-8 sm:py-24"><div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.8fr_1.2fr]"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-leaf">Informasi Perusahaan</p><h2 class="mt-4 font-display text-4xl sm:text-5xl">Data legalitas</h2><p class="mt-4 leading-7 text-muted">Data dicantumkan sesuai keterangan perusahaan. Rujuk dokumen dan instansi berwenang untuk verifikasi resmi.</p></div><dl class="divide-y divide-[#e8e2d7] overflow-hidden rounded-3xl border border-[#e2dbce] bg-white/70"><div class="grid gap-2 p-6 sm:grid-cols-[.65fr_1.35fr]"><dt class="text-sm text-muted">Nama perusahaan</dt><dd class="font-semibold">PR. Supi Suwarjo</dd></div><div class="grid gap-2 p-6 sm:grid-cols-[.65fr_1.35fr]"><dt class="text-sm text-muted">Bidang usaha</dt><dd class="font-semibold">Manufaktur / Industri Hasil Tembakau (IHT)</dd></div><div class="grid gap-2 p-6 sm:grid-cols-[.65fr_1.35fr]"><dt class="text-sm text-muted">Golongan</dt><dd class="font-semibold">Golongan III</dd></div><div class="grid gap-2 p-6 sm:grid-cols-[.65fr_1.35fr]"><dt class="text-sm text-muted">NPPBKC</dt><dd class="break-all font-semibold">3304065103910001-062013</dd></div></dl></div></section>
+<section id="kontak" class="scroll-mt-24 bg-ink px-5 py-20 text-white sm:px-8"><div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.8fr_1.2fr]"><div><p class="text-xs font-bold uppercase tracking-[.2em] text-amber">Kontak Korporat</p><h2 class="mt-4 font-display text-4xl sm:text-5xl">Informasi kantor</h2><p class="mt-4 leading-7 text-white/65">Untuk korespondensi umum perusahaan.</p></div><div class="grid gap-4 sm:grid-cols-2"><article class="rounded-3xl border border-white/15 bg-white/[.05] p-7 sm:col-span-2"><h3 class="text-sm font-semibold text-amber">Alamat pabrik</h3><address class="mt-3 not-italic leading-7 text-white/80">Jl. Raya Karangkobar, Desa Petambakan RT 03/RW 04,<br>Kecamatan Madukara, Kabupaten Banjarnegara,<br>Jawa Tengah.</address><a class="mt-4 inline-block text-sm font-semibold text-amber underline underline-offset-4" href="https://maps.google.com/?q=Jl.+Raya+Karangkobar,+Desa+Petambakan,+Madukara,+Banjarnegara,+Jawa+Tengah" target="_blank" rel="noopener noreferrer">Lihat lokasi di peta ↗</a></article><article class="rounded-3xl border border-white/15 bg-white/[.05] p-7"><h3 class="text-sm font-semibold text-amber">Telepon kantor</h3><a class="mt-3 inline-block text-xl font-medium hover:text-amber" href="tel:+6281328156037">0813 2815 6037</a><p class="mt-2 text-sm text-white/55">Kontak korporat umum.</p></article><article class="rounded-3xl border border-white/15 bg-white/[.05] p-7"><h3 class="text-sm font-semibold text-amber">Lokasi</h3><p class="mt-3 text-xl font-medium">Banjarnegara</p><p class="mt-2 text-sm text-white/55">Jawa Tengah, Indonesia</p></article></div></div></section>
+</main>
+<footer class="border-t border-white/10 bg-ink px-5 py-6 text-xs text-white/55 sm:px-8"><div class="mx-auto flex max-w-7xl flex-col gap-2 sm:flex-row sm:justify-between"><p>© <span id="year">2026</span> PR. Supi Suwarjo. Informasi korporat.</p><p>Merokok berbahaya bagi kesehatan. Nikotin menyebabkan ketergantungan.</p></div></footer>
+<script>const toggle=document.getElementById('menu-toggle'),links=document.getElementById('nav-links');toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));links.classList.toggle('hidden',open)});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{toggle.setAttribute('aria-expanded','false');links.classList.add('hidden')}));document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
